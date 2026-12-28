@@ -1,0 +1,46 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Library Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Library Management System</h1>
+
+    <div class="container">
+
+        <h2>Add / Update Book</h2>
+
+        <input type="hidden" id="bookId">
+
+        <input type="text" id="title" placeholder="Book Title">
+
+        <input type="text" id="author" placeholder="Author Name">
+
+        <input type="number" id="year" placeholder="Publication Year">
+
+        <button onclick="saveBook()">Save Book</button>
+
+        <h2>All Books</h2>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Title</th>
+                    <th>Author</th>
+                    <th>Year</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+
+            <tbody id="bookList"></tbody>
+        </table>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
