@@ -1,12 +1,18 @@
-console.log("data1");
-console.log("data2");
+const fs = require('fs');
 
-const f=require("fs");
-// f.writeFileSync("out.txt","hello to all,i am lavanya");
-// f.appendFileSync("out2.txt","hello! lavanya");
-console.log("data3");
-console.log("data4");
+// Create
+fs.writeFileSync('student.txt', 'Hello Student');
 
-// f.writeFile("out.txt","hello! lavanya",(err)=>(console.log("error",err)))
-const r=f.readFileSync("out.txt","utf-8");
-console.log(r);
+// Read
+console.log(fs.readFileSync('student.txt', 'utf8'));
+
+// Update
+fs.appendFileSync('student.txt', '\nWelcome to Node.js');
+
+// Read updated file
+console.log(fs.readFileSync('student.txt', 'utf8'));
+
+// Delete
+fs.unlinkSync('student.txt');
+
+console.log("File deleted");
